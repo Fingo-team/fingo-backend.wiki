@@ -7,7 +7,7 @@ v{x.x}은 api의 버전을 나타냅니다.
 ### 2. API
 
 - UserAPI
-    - (Authorization)[]
-    - (UserActivity)[]
+    - [Authorization]()
+    - [UserActivity]()
 - MovieAPI
-    - (Search)[]
+    - [Search]()
