@@ -4,6 +4,8 @@
 team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 됩니다.
 v{x.x}은 api의 버전을 나타냅니다.
 ### 2. API
+
+## <User API
 #### User SignUp
 > 새로운 아이디를 생성하고, token이 return 됩니다.<br><br>
 > 요청 : **POST**<br>
@@ -36,6 +38,7 @@ v{x.x}은 api의 버전을 나타냅니다.
 > (없음)
 >
 
+## Movie API
 #### Boxoffice List
 > 영화 정보를 담은 json data가 배열 형태(10개)로 return 됩니다.<br><br>
 > 요청 : **GET**<br>
