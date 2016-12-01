@@ -9,7 +9,7 @@ http://{domain}/api/v{x.x}/
 ### 2. API
 
 - UserAPI
-    - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/UserAPI)
+    - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/User-API)
     - [UserActivity]()
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/Search-API)
