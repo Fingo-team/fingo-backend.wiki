@@ -2,7 +2,9 @@
 
 ### 1. 사용법
 team-5 channel에 공유된 url 뒤에 해당 url을 붙여서 요청하시면 됩니다.<br>
-v{x.x}은 api의 버전을 나타냅니다.  
+v{x.x}은 api의 버전을 나타냅니다.<br>
+요청주소<br>
+http://{domain}/api/v{x.x}/
 
 ### 2. API
 
