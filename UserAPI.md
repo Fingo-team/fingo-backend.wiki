@@ -10,6 +10,7 @@
   "token": [토큰 값]
 }
 >
+
 #### User Login
 > Login이 성공하면, token이 return 됩니다.<br><br>
 > 요청 : **POST**<br>
@@ -21,6 +22,7 @@
   "token": [토큰 값]
 }
 >
+
 #### User Logout
 > Logout이 성공하면, token이 삭제되고 return은 없습니다.<br><br>
 > 요청 : **POST**<br>
