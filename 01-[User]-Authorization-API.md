@@ -7,6 +7,16 @@
 > 200 OK
 >
 
+
+### User Activate
+> User Account Activation에 사용합니다.<br><br>
+> 요청 : **GET**<br>
+> url : /api/v1.0/user/activate/[hash value]/<br><br>
+> return data form : <br>
+> 200 OK
+>
+
+
 ### Login
 > Login이 성공하면, token이 return 됩니다.<br><br>
 > 요청 : **POST**<br>
