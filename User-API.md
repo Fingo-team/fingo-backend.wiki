@@ -27,3 +27,24 @@
 > return data form : <br>
 > (없음)
 >
+
+#### User Facebook Login
+> access_token이 주어지고 체크 후에 확인이 되면 토근을 반환합니다.<br><br>
+> 요청 : **POST**<br>
+> url : /api/v1.0/user/fb_login/<br><br>
+>     /{access_token}/
+> return data form : <br>
+```
+status = 200
+{
+  "token": [토큰 값]
+}
+```
+성공하지 못하면 오류메세지가 반환됩니다.
+```
+status = 400
+{
+  "error": [에러 메세지]
+}
+```
+>
