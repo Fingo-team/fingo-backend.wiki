@@ -31,8 +31,8 @@
 #### User Facebook Login
 > access_token이 주어지고 체크 후에 확인이 되면 토근을 반환합니다.<br><br>
 > 요청 : **POST**<br>
-> url : /api/v1.0/user/fb_login/<br><br>
->     /{access_token}/
+> url : /api/v1.0/user/fb_login/<br>
+>     /{access_token}/<br><br>
 > return data form : <br>
 ```
 status = 200
