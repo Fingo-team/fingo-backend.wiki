@@ -1,5 +1,5 @@
 ## Search API
-#### Movie Boxoffice List
+### Movie Boxoffice List
 > 영화 정보를 담은 json data가 배열 형태(10개)로 return 됩니다.<br><br>
 > 요청 : **GET**<br>
 > url : /api/v1.0/movie/boxoffice/<br><br>
@@ -27,7 +27,7 @@
 >
 
 
-#### Movie Detail
+### Movie Detail
 > 배우와 감독, comment가 다수일 경우, 해당 data가 배열 형태로 return 됩니다.<br><br>
 > 요청 : **GET**<br>
 > url : /api/v1.0/movie/detail/[영화 ID]/<br><br>
@@ -75,7 +75,7 @@
 >```
 
 
-#### Movie Search
+### Movie Search
 > return되는 형태는 위의 Movie Detail과 같습니다.<br>
 > 현재는 영화 제목만 검색합니다. 해당 이름이 포함된 영화가 여러 개일 경우 배열로 반환됩니다.<br><br>
 > 요청 : **GET**<br>
@@ -94,13 +94,40 @@
   },
   ...
 ]
->
+>```
 
-#### Movie Score
+### Movie Score
 > return값은 없습니다..<br>
 > 해당 영화의 평균 점수가 저장되고, User가 준 개인 점수도 따로 저장됩니다.<br><br>
 > 요청 : **POST**<br>
 > url : /api/v1.0/movie/score/[영화 ID]/<br>
+> Parameter : /{score}/
 > return data form : <br>
 > (없음)
 >
+
+### Movie Wish
+> return값은 없습니다..<br>
+> 해당 영화의 보고싶어요가 저장됩니다.<br><br>
+
+> url : /api/v1.0/movie/wish/[영화 ID]/<br>
+> parameter : /{wish_true}/
+> 요청 : **GET**<br>
+> return data form : <br>
+> 
+> ```
+{
+  "wish_movie": [보고싶어요 값]
+}
+>```
+
+> 요청 : **POST**<br>
+> return data form : <br>
+> 
+>```
+{
+  "info": [메세지]
+}
+>```
+ 
+
