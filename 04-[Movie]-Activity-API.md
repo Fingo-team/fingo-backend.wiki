@@ -1,6 +1,43 @@
 ## Activitiy API
 
 ### Comment
+>- 유저가 해당 영화에 남긴 댓글을 return합니다.<br>
+>- 요청 : **GET**<br>
+>- url : /api/v1.0/movie/[영화 ID]/comment/<br>
+>- return data form : <br>
+>
+> ```
+{
+  "user": {
+    "id": [user ID],
+    "nickname": [user 닉네임],
+    "level": [user 레벨],
+    "user_img": [user 프로필 이미지 url],
+    "cover_img": [[user 커버 이미지 url]]
+  },
+  "comment": [댓글],
+  "score": [user 점수]
+}
+>```  
+>- 요청 : **POST**<br>
+>- 해당 영화에 대한 유저의 댓글이 저장됩니다.<br>
+>- Parameter
+>>- comment
+>
+>- return data form : <br>
+> 201 CREATED<br><br>
+>- 요청 : **PATCH**<br>
+>- 해당 영화에 대한 유저의 댓글이 수정됩니다.<br>
+>- Parameter
+>>- comment
+>
+>- return data form : <br>
+> 200 OK<br><br>
+>- 요청 : **DELETE**<br>
+>- 해당 영화에 대한 유저의 댓글이 삭제됩니다.<br>
+>- return data form : <br>
+> 200 OK
+>
 
 
 ### Movie Score
