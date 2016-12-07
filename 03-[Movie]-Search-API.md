@@ -75,6 +75,33 @@
 >```
 
 
+### Movie Comments
+> 해당 Movie에 대한 Comments가 배열 형태로 return됩니다.  
+> Page는 10개의 Comments마다 나눠집니다. <br><br>
+> 요청 : **GET**<br>
+> url : /api/v1.0/movie/detail/[영화 ID]/comments/<br><br>
+> return data form : <br>
+> ```
+{
+  "next": [다음 페이지 url],
+  "previous": [이전 페이지 url],
+  "results": [
+    {
+      "user": {
+        "id": [user ID],
+        "nickname": [user 닉네임],
+        "level": [user 레벨],
+        "user_img": [user 프로필 이미지 url],
+        "cover_img": [user 커버 이미지 url],
+      },
+      "comment": [댓],
+      "score": [점수]
+    }
+  ]
+}
+>```
+
+
 ### Movie Search
 > return되는 형태는 위의 Movie Detail과 같습니다.<br>
 > 현재는 영화 제목만 검색합니다. 해당 이름이 포함된 영화가 여러 개일 경우 배열로 반환됩니다.<br><br>
