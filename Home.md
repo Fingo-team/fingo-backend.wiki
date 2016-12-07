@@ -11,6 +11,7 @@ http://{domain}/api/v{x.x}/
 - UserAPI
     - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API)
         - [SignUp](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#signup)
+        - [Activate](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#user-activate)
         - [Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#login)
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
