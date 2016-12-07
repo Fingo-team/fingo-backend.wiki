@@ -4,7 +4,7 @@
 > 요청 : **POST**<br>
 > url : /api/v1.0/user/signup/<br><br>
 > return data form : <br>
-> (없음)
+> 200 OK
 >
 
 ### Login
@@ -12,7 +12,7 @@
 > 요청 : **POST**<br>
 > url : /api/v1.0/user/login/<br><br>
 > return data form : <br>
-> 
+>   
 ```
 {
   "token": [토큰 값]
@@ -25,7 +25,7 @@
 > 요청 : **POST**<br>
 > url : /api/v1.0/user/logout/<br><br>
 > return data form : <br>
-> (없음)
+> 200 OK
 >
 
 ### Facebook_Login
@@ -36,16 +36,8 @@
 > Parameter : /{access_token}/<br><br>
 > return data form : <br>
 ```
-status = 200
 {
   "token": [토큰 값]
 }
 ```
 성공하지 못하면 오류메세지가 반환됩니다.
-```
-status = 400
-{
-  "error": [에러 메세지]
-}
-```
->
