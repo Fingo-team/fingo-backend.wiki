@@ -107,9 +107,7 @@
 >
 
 ### Movie Wish
-> return값은 없습니다..<br>
-> 해당 영화의 보고싶어요가 저장됩니다.<br><br>
-
+> 해당 영화의 보고싶어요가 저장됩니다.<br>
 > url : /api/v1.0/movie/wish/[영화 ID]/<br>
 > parameter : /{wish_true}/<br>
 > 요청 : **GET**<br>
