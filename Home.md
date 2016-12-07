@@ -16,11 +16,11 @@ http://{domain}/api/v{x.x}/
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
 - ActivityAPI
 - MovieAPI
-    - [Search](https://github.com/Fingo-team/fingo-backend/wiki/Search-API)
-        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
-            - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
-        - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
-        - [Search](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+    - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
+        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#signup)
+            - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#signup)
+        - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#signup)
+        - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#signup)
     - [Activity]
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
         - [Score](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
