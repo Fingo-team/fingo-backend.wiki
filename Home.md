@@ -10,6 +10,10 @@ http://{domain}/api/v{x.x}/
 
 - UserAPI
     - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/User-API)
+        - [SignUp](https://github.com/Fingo-team/fingo-backend/wiki/User-API#user-signup)
+        - [Login](https://github.com/Fingo-team/fingo-backend/wiki/User-API#user-login)
+        - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/User-API#user-logout)
+        - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/User-API#user-facebook_login)
     - [UserActivity]()
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/Search-API)
