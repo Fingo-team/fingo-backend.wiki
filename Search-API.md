@@ -111,7 +111,7 @@
 > 해당 영화의 보고싶어요가 저장됩니다.<br><br>
 
 > url : /api/v1.0/movie/wish/[영화 ID]/<br>
-> parameter : /{wish_true}/
+> parameter : /{wish_true}/<br>
 > 요청 : **GET**<br>
 > return data form : <br>
 > 
@@ -129,5 +129,9 @@
   "info": [메세지]
 }
 >```
- 
-
+>성공하지 못하면 오류메세지가 반환됩니다.
+>```
+{
+  "error": [에러 메세지]
+}
+>```
