@@ -4,8 +4,8 @@
 
 
 ### Movie Score
-> 유저가 준 영화 점수가 반환됩니다.<br>  
-> 요청 : **GET**<br>  
+> 유저가 준 영화 점수가 반환됩니다.<br>
+> 요청 : **GET**<br>
 > url : /api/v1.0/movie/score/[영화 ID]/<br>
 > return data form : <br>
 >
