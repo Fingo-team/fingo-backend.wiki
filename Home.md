@@ -14,6 +14,14 @@ http://{domain}/api/v{x.x}/
         - [Login](https://github.com/Fingo-team/fingo-backend/wiki/User-API#login)
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/User-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/User-API#facebook_login)
-    - [UserActivity]()
+- ActivityAPI
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/Search-API)
+        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+            - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+        - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+        - [Search](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+    - [Activity]
+        - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+        - [Score](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
+        - [Wish](https://github.com/Fingo-team/fingo-backend/wiki/User-API#signup)
