@@ -74,7 +74,7 @@
 
 >- 요청 : **POST**<br>
 >- Parameter
->>- wish_true  
+>>- wish_movie ('True' or 'False'로 인자 전달)  
 >
 >- return data form : <br>
 > 200 OK  
