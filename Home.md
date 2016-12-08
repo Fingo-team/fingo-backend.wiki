@@ -16,13 +16,17 @@ http://{domain}/api/v{x.x}/
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
 - ActivityAPI
-    - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-detail)
-    - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
+    - [Activity]
+        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-detail)
+        - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
+        - [Watched Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
+        - [Wish Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
             - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-comments)
         - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
+        - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
         - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-search)
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
