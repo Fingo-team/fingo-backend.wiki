@@ -16,7 +16,7 @@ http://{domain}/api/v{x.x}/
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
 - ActivityAPI
-    - [Activity]
+    - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-detail)
         - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
         - [Watched Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
