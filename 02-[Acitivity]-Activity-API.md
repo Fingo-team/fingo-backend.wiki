@@ -24,7 +24,7 @@
 
 
 ### User Comments
->- user의 모든 commets와 그에 대한 영화 정보가 배열로 return 됩니다.
+>- user의 모든 comments와 그에 대한 영화 정보가 배열로 return 됩니다.
 >- page는 10개 단위로 구분됩니다.<br><br>
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/activity/user/comments/<br><br>
@@ -60,6 +60,62 @@
     },
     ...
     ]
+}
+```
+>
+
+### Watched Movies
+>- user가 '봤어요'한 영화들의 정보가 배열로 return 됩니다.
+>- page는 30개 단위로 구분됩니다.<br><br>
+>- 요청 : **GET**<br>
+>- url : /api/v1.0/activity/user/watched/movies/<br><br>
+>- return data form : <br>
+> 
+```
+{
+  "next": [다음 페이지 url],
+  "previous": [이전 페이지 url],
+  "results": [
+    {
+      "activity_time": [user의 activity 수정 시간],
+      "movie": {
+        "id": [영화 ID],
+        "title": [영화 제목],
+        "img": [영화 포스터 이미지],
+        "score": [영화 평균 점수],
+        "first_run_date": [영화 개봉일]
+      }
+    }
+  ...
+  ]
+}
+```
+>
+
+### Wish Movies
+>- user가 '보고싶어요'한 영화들의 정보가 배열로 return 됩니다.
+>- page는 30개 단위로 구분됩니다.<br><br>
+>- 요청 : **GET**<br>
+>- url : /api/v1.0/activity/user/wish/movies/<br><br>
+>- return data form : <br>
+> 
+```
+{
+  "next": [다음 페이지 url],
+  "previous": [이전 페이지 url],
+  "results": [
+    {
+      "activity_time": [user의 activity 수정 시간],
+      "movie": {
+        "id": [영화 ID],
+        "title": [영화 제목],
+        "img": [영화 포스터 이미지],
+        "score": [영화 평균 점수],
+        "first_run_date": [영화 개봉일]
+      }
+    }
+  ...
+  ]
 }
 ```
 >
