@@ -38,7 +38,7 @@
   "data": [
     {
       "rank": [영화순위],
-      "movie":	{
+      "movie": {
 	  "title": [영화 제목],
 	  "actor": [
 	    {
@@ -76,7 +76,7 @@
 	  "first_run_date": [영화 개봉일],
 	  "score": [영화 평점],
 	  "nation_code": [국가]
-	}
+	 }
     },
   ...
   ]
