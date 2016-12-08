@@ -19,8 +19,8 @@ http://{domain}/api/v{x.x}/
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-detail)
         - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
-        - [Watched Movies]https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#watched-movies
-        - [Wish Movies]https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#wish-movies
+        - [Watched Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#watched-movies)
+        - [Wish Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#wish-movies)
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
