@@ -26,7 +26,7 @@ http://{domain}/api/v{x.x}/
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
             - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-comments)
         - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
-        - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
+        - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
         - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-search)
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
