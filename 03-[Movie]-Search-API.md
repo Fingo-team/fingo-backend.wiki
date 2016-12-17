@@ -179,3 +179,36 @@
   ...
 ]
 >```
+
+
+### Movie Random
+>- 평가하지 않은 영화가 무작위로 30개가 반환됩니다.<br><br>
+>- 요청 : **GET**<br>
+>- url : /api/v1.0/movie/random/<br><br>
+>- return data form : <br>
+> ```
+{
+  "data": [
+    	{
+      	    "id": [영화 ID]
+            "title": [영화 제목],
+            "genre": [
+	        {
+	             "name": [장르]
+       	        },
+	        ...
+             ],
+             "img": [영화 포스터 이미지],
+             "first_run_date": [영화 개봉일],
+             "score": [영화 평점],
+             "nation_code": [
+	       {
+	            "name": [국가]
+	       },
+	       ...
+               ]
+          },
+          ...
+   ]
+}
+>```
