@@ -11,49 +11,35 @@
     {
       "rank": [영화순위],
       "movie": {
-        "id": [영화 ID],
-        "title": [영화 제목],
-        "genre": [영화 장르],
-        "img": [영화 포스터 이미지],
-        "first_run_date": [개봉일],
-        "score": [영화 평점],
-        "nation_code": [국가]
-      }
-    },
-  ...
-  ]
-}
-```
->
-
-
-### Movie Boxoffice Detail List
->- Boxoffice Detail 영화 정보를 담은 json data가 배열 형태(10개)로 return 됩니다.<br><br>
->- 요청 : **GET**<br>
->- url : /api/v1.0/movie/boxoffice/detail/<br><br>
->- return data form : <br>
-> 
-```
-{
-  "data": [
-    {
-      "rank": [영화순위],
-      "movie": {
 	  "title": [영화 제목],
-	  "actor": [
+	  "actors" : [
 	    {
-	      "name": [배우 이름],
-	      "img": [배우 이미지]
+		"actor": {
+		   "name": [배우 이름],
+		   "img": [배우 이미지]
+		},
+		"role" : [배우 역할]
 	    },
-	  ...
+	    ...
 	  ],
 	  "director": [
 	    {
-	      "name": [감독 이름],
-	      "img": [감독 이미지]
+	        "name": [감독 이름],
+	        "img": [감독 이미지]
 	    }
 	  ],
-	  "genre": [장르],
+	  "genre": [
+             {
+                "name": [장르],
+             },
+             ...
+          ],
+          "nation_code": [
+	      {
+		"name": [국가],
+	      },
+	      ...
+	  ],
 	  "story": [줄거리],
 	  "img": [영화 포스터 이미지],
 	  "stillcut": [
@@ -75,7 +61,6 @@
 	  ],
 	  "first_run_date": [영화 개봉일],
 	  "score": [영화 평점],
-	  "nation_code": [국가]
 	 }
     },
   ...
@@ -93,20 +78,35 @@
 > ```
 {
   "title": [영화 제목],
-  "actor": [
+  "actors" : [
     {
-      "name": [배우 이름],
-      "img": [배우 이미지]
+        "actor": {
+           "name": [배우 이름],
+           "img": [배우 이미지]
+        },
+        "role" : [배우 역할]
     },
-  ...
+    ...
   ],
   "director": [
-    {
-      "name": [감독 이름],
-      "img": [감독 이미지]
-    }
+      {
+        "name": [감독 이름],
+        "img": [감독 이미지]
+      },
+      ...
   ],
-  "genre": [장르],
+  "genre": [
+      {
+        "name": [장르],
+      },
+      ...
+  ],
+  "nation_code": [
+      {
+        "name": [국가],
+      },
+      ...
+  ],
   "story": [줄거리],
   "img": [영화 포스터 이미지],
   "stillcut": [
@@ -128,7 +128,6 @@
   ],
   "first_run_date": [영화 개봉일],
   "score": [영화 평점],
-  "nation_code": [국가]
 }
 >```
 
