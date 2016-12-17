@@ -61,4 +61,15 @@
   "token": [토큰 값]
 }
 ```
+
+### Upload_Profile
+>- 유저의 프로필 사진을 등록합니다.<br><br>
+>- 요청 : **POST**<br>
+>- url : /api/v1.0/user/upload_profile/<br>
+>- Parameter
+>>- user_img
+>
+>- return data form : <br>
+> 200 OK
+>
 성공하지 못하면 오류메세지가 반환됩니다.
