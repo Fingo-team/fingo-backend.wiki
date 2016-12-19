@@ -33,3 +33,4 @@
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
         - [Score](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-score)
         - [Wish](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-wish)
+- StatisticsAPI
