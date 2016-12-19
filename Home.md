@@ -42,5 +42,5 @@
         - [Wish](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-wish)
 <br><br>
 - StatisticsAPI
-    - [Statistics]
-        - [All]
+    - [Statistics](https://github.com/Fingo-team/fingo-backend/wiki/05-%5BStatisitcs%5D-Statistics-API#statistics-api)
+        - [All](https://github.com/Fingo-team/fingo-backend/wiki/05-%5BStatisitcs%5D-Statistics-API#all)
