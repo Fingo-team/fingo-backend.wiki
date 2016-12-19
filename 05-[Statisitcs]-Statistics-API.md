@@ -1,10 +1,11 @@
 ## Statistics API
 ### All
-내가 본 영화, 별점, 국가, 장르, 배우, 감독이 높은 순으로 출력됩니다.<br><br>
-요청 : **GET**<br>
-url : /api/v1.0/statistics/all/<br>  
+:o: 내가 본 영화, 별점, 국가, 장르, 배우, 감독이 높은 순으로 출력됩니다.<br><br>
+:o: 요청 : **GET**<br>
+:o: url : /api/v1.0/statistics/all/<br>
+:o: prameter : 없음
 
-출력방식 <br>
+:heavy_check_mark: 출력방식 <br>
 
 |출력변수                      |설명                         |
 |----------------------------|----------------------------|
@@ -32,33 +33,14 @@ url : /api/v1.0/statistics/all/<br>
 |&nbsp;&nbsp;&nbsp;&nbsp; ㄴ movie_count||
 |ㄴ point_five||
 |ㄴ one||
-|||
-|||
-|||
-|||
-  - 
-  - 
-  - one_point_five
-  - two
-  - two_point_five
-  - three
-  - three_point_five
-  - four
-  - four_point_five
-  - five
-|&nbsp;&nbsp;&nbsp;&nbsp;||
-- 
-  - 
-    - 
-  - 
-- 
-  - 
-    - 
-  - 
-- 
-  - 
-    - 
-    - 
+|ㄴ one_point_five||
+|ㄴ two||
+|ㄴ two_point_five||
+|ㄴ three||
+|ㄴ three_point_five||
+|ㄴ four||
+|ㄴ four_point_five||
+|ㄴ five||
 
 return data form : <br>
 
