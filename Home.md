@@ -1,3 +1,4 @@
+
 #Fingo API Documents
 
 ### 1. 사용법
@@ -15,12 +16,15 @@
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
         - [Upload_Profile](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#upload_profile)
+        - [Activate]
+<br><br>
 - ActivityAPI
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-detail)
         - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#user-comments)
         - [Watched Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#watched-movies)
         - [Wish Movies](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API#wish-movies)
+<br><br>
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
         - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
@@ -29,8 +33,14 @@
         - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
         - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-search)
         - [Random](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-random)
+        - [Main Page]
+        - [Month Movies]
+        - [Genre Movies]
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
         - [Score](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-score)
         - [Wish](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-wish)
+<br><br>
 - StatisticsAPI
+    - [Statistics]
+        - [All]
