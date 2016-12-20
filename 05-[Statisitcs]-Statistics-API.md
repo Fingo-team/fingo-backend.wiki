@@ -50,9 +50,9 @@ return data form : <br>
     {
       "actor": {
         "name": [배우 이름],
-        "img": [배우 이미지]
+        "img":  [배우 이미지]
       },
-      "count": [배우 카운트]
+      "count":  [배우 카운트]
     },
     ... (10명)
   ],
@@ -60,9 +60,9 @@ return data form : <br>
     {
       "director": {
         "name": [감독 이름],
-        "img": [감독 이미지]
+        "img":  [감독 이미지]
       },
-      "count": [감독 카운트]
+      "count":  [감독 카운트]
     },
     ... (10명)
   ],
@@ -71,7 +71,7 @@ return data form : <br>
       "nation": {
         "name": [국가 이름]
       },
-      "count": [국가 카운트]
+      "count":  [국가 카운트]
     },
     ... (6개)
   ],
@@ -80,14 +80,14 @@ return data form : <br>
       "genre": {
         "name": [장르]
       },
-      "count": [장르 카운트]
+      "count":  [장르 카운트]
     },
     ... (7개)
   ],
   "scores": {
     "user_statistics": {
-      "user": [유저 ID],
-      "movie_count": [본 영화 개수]
+      "user":        [유저 ID],
+      "movie_count": [본 영화 개수] 
     },
     "point_five":       [0.5 개수],
     "one":              [1.0 개수],
