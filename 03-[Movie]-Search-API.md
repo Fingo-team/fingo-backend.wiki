@@ -170,7 +170,8 @@
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/random/<br><br>
 >- return data form : <br>
-> ```
+
+```python
 {
   "data": [
     {
