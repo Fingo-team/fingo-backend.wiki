@@ -6,7 +6,8 @@
 >- url : /api/v1.0/movie/[영화 ID]/comment/<br>
 >- return data form : <br>
 >
-> ```
+
+```python
 {
   "user": {
     "id": [user ID],
@@ -18,7 +19,8 @@
   "comment": [댓글],
   "score": [user 점수]
 }
->```  
+```
+  
 >- 요청 : **POST**<br>
 >- 해당 영화에 대한 유저의 댓글이 저장됩니다.<br>
 >- Parameter
@@ -46,11 +48,13 @@
 >- url : /api/v1.0/movie/score/[영화 ID]/<br>
 >- return data form : <br>
 >
-> ```
+
+```python
 {
   "score": [유저가 준 영화 점수]
 }
->```
+```
+
 >- 요청 : **POST**<br>
 >- 해당 영화의 평균 점수가 저장되고, User가 준 개인 점수도 따로 저장됩니다.<br>
 >- Parameter
@@ -66,11 +70,12 @@
 >- 요청 : **GET**<br>
 >- return data form : <br>
 > 
-> ```
+
+```python
 {
   "wish_movie": [보고싶어요 값]
 }
->```
+```
 
 >- 요청 : **POST**<br>
 >- Parameter
