@@ -5,69 +5,58 @@
 >- url : /api/v1.0/movie/boxoffice/<br><br>
 >- return data form : <br>
 > 
-```
+
+```python
 {
   "data": [
     {
       "rank": [영화순위],
       "movie": {
-	  "title": [영화 제목],
-	  "actors" : [
-	    {
-		"actor": {
-		   "name": [배우 이름],
-		   "img": [배우 이미지]
-		},
-		"role" : [배우 역할]
-	    },
-	    ...
-	  ],
-	  "director": [
-	    {
-	        "name": [감독 이름],
-	        "img": [감독 이미지]
-	    }
-	  ],
-	  "genre": [
-             {
-                "name": [장르],
-             },
-             ...
-          ],
-          "nation_code": [
-	      {
-		"name": [국가],
-	      },
-	      ...
-	  ],
-	  "story": [줄거리],
-	  "img": [영화 포스터 이미지],
-	  "stillcut": [
-	    {
-	      "img": [스틸컷 1]
-	    },
-	    {
-	      "img": [스틸컷 2]
-	    },
-	    {
-	      "img": [스틸컷 3]
-	    },
-	    {
-	      "img": [스틸컷 4]
-	    },
-	    {
-	      "img": [스틸컷 5]
-	    }
-	  ],
-	  "first_run_date": [영화 개봉일],
-	  "score": [영화 평점],
-	 }
+        "title": [영화 제목],
+	"actors" : [
+	  {
+            "actor": {
+              "name": [배우 이름],
+	      "img":  [배우 이미지]
+            },
+            "role" :  [배우 역할]
+	  },
+	  ...
+	],
+	"director": [
+	  {
+	    "name": [감독 이름],
+	    "img":  [감독 이미지]
+	  },
+          ...
+	],
+	"genre": [
+          {
+            "name": [장르],
+          },
+          ...
+        ],
+        "nation_code": [
+	  { "name": [국가] },
+	  ...
+	],
+	"story": [줄거리],
+	"img":   [영화 포스터 이미지],
+	"stillcut": [
+	  { "img": [스틸컷 1] },
+	  { "img": [스틸컷 2] },
+	  { "img": [스틸컷 3] },
+	  { "img": [스틸컷 4] },
+	  { "img": [스틸컷 5] }
+	],
+	"first_run_date": [영화 개봉일],
+	"score":          [영화 평점],
+      }    
     },
-  ...
+    ...
   ]
 }
 ```
->
 
 
 ### Movie Detail
@@ -75,62 +64,48 @@
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/detail/[영화 ID]/<br><br>
 >- return data form : <br>
-> ```
+
+```python
 {
   "title": [영화 제목],
   "actors" : [
     {
-        "actor": {
-           "name": [배우 이름],
-           "img": [배우 이미지]
-        },
-        "role" : [배우 역할]
+      "actor": {
+        "name": [배우 이름],
+        "img":  [배우 이미지]
+      },
+      "role" :  [배우 역할]
     },
     ...
   ],
   "director": [
-      {
-        "name": [감독 이름],
-        "img": [감독 이미지]
-      },
-      ...
+    {
+      "name": [감독 이름],
+      "img":  [감독 이미지]
+    },
+    ...
   ],
   "genre": [
-      {
-        "name": [장르],
-      },
-      ...
+    { "name": [장르] },
+    ...
   ],
   "nation_code": [
-      {
-        "name": [국가],
-      },
-      ...
+    { "name": [국가] },
+    ...
   ],
   "story": [줄거리],
-  "img": [영화 포스터 이미지],
+  "img":   [영화 포스터 이미지],
   "stillcut": [
-    {
-      "img": [스틸컷 1]
-    },
-    {
-      "img": [스틸컷 2]
-    },
-    {
-      "img": [스틸컷 3]
-    },
-    {
-      "img": [스틸컷 4]
-    },
-    {
-      "img": [스틸컷 5]
-    }
+    { "img": [스틸컷 1] },
+    { "img": [스틸컷 2] },
+    { "img": [스틸컷 3] },
+    { "img": [스틸컷 4] },
+    { "img": [스틸컷 5] }
   ],
   "first_run_date": [영화 개봉일],
-  "score": [영화 평점],
+  "score":          [영화 평점],
 }
->```
-
+```
 
 ### Movie Comments
 >- 해당 Movie에 대한 Comments가 배열 형태로 return됩니다.  
@@ -138,25 +113,26 @@
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/detail/[영화 ID]/comments/<br><br>
 >- return data form : <br>
-> ```
+
+```python
 {
-  "next": [다음 페이지 url],
+  "next":     [다음 페이지 url],
   "previous": [이전 페이지 url],
   "results": [
     {
       "user": {
-        "id": [user ID],
-        "nickname": [user 닉네임],
-        "level": [user 레벨],
-        "user_img": [user 프로필 이미지 url],
+        "id":        [user ID],
+        "nickname":  [user 닉네임],
+        "level":     [user 레벨],
+        "user_img":  [user 프로필 이미지 url],
         "cover_img": [user 커버 이미지 url],
       },
-      "comment": [댓],
-      "score": [점수]
+      "comment":     [댓글],
+      "score":       [점수]
     }
   ]
 }
->```
+```
 
 
 ### Movie Search
@@ -165,20 +141,20 @@
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/search/?q=[검색어]<br><br>
 >- return data form : <br>
-> ```
+```python
 [
   {
-    "id": [영화 ID],
-    "title": [영화 제목],
-    "genre": [장르],
-    "img": [영화 포스터 이미지],
+    "id":             [영화 ID],
+    "title":          [영화 제목],
+    "genre":          [장르],
+    "img":            [영화 포스터 이미지],
     "first_run_date": [영화 개봉일],
-    "score": [영화 평점],
-    "nation_code": [국가]
+    "score":          [영화 평점],
+    "nation_code":    [국가]
   },
   ...
 ]
->```
+```
 
 
 ### Movie Random
@@ -189,29 +165,25 @@
 > ```
 {
   "data": [
-    	{
-      	    "id": [영화 ID]
-            "title": [영화 제목],
-            "genre": [
-	        {
-	             "name": [장르]
-       	        },
-	        ...
-             ],
-             "img": [영화 포스터 이미지],
-             "first_run_date": [영화 개봉일],
-             "score": [영화 평점],
-             "nation_code": [
-	       {
-	            "name": [국가]
-	       },
-	       ...
-               ]
-          },
-          ...
-   ]
+    {
+      "id":    [영화 ID]
+      "title": [영화 제목],
+      "genre": [
+        { "name": [장르] },
+	...
+      ],
+      "img":            [영화 포스터 이미지],
+      "first_run_date": [영화 개봉일],
+      "score":          [영화 평점],
+      "nation_code": [
+        { "name": [국가] },
+        ...
+      ]
+    },
+    ...
+  ]
 }
->```
+```
 
 ### Main Page
 >- 박스오피스, 이달의 영화, 장르별 영화에 대한 스틸컷과 url이 제공 됩니다.<br><br>
@@ -239,6 +211,7 @@
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/random/<br><br>
 >- return data form : <br>
+
 ```python
 {
   "data": [
@@ -246,18 +219,14 @@
       "id":       [영화 ID]
       "title":    [영화 제목],
       "genre": [
-        {
-          "name": [장르]
-        },
+        { "name": [장르] },
         ...
       ],
-      "img":      [영화 이미지],
+      "img":            [영화 이미지],
       "first_run_date": [영화 개봉일],
-      "score":    [영화 점수],
+      "score":          [영화 점수],
       "nation_code": [
-        {
-          "name": [국가]
-        },
+        { "name": [국가] },
         ...
       ]
     },
@@ -273,6 +242,7 @@
 >>- genre
 >
 >- return data form : <br>
+
 ```python
 {
   "data": [
@@ -280,18 +250,14 @@
       "id":       [영화 ID]
       "title":    [영화 제목],
       "genre": [
-        {
-          "name": [장르]
-        },
+        { "name": [장르] },
         ...
       ],
-      "img":      [영화 이미지],
+      "img":            [영화 이미지],
       "first_run_date": [영화 개봉일],
-      "score":    [영화 점수],
+      "score":          [영화 점수],
       "nation_code": [
-        {
-          "name": [국가]
-        },
+        { "name": [국가] },
         ...
       ]
     },
