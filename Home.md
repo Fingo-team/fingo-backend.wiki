@@ -31,11 +31,11 @@
             - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-comments)
         - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-search)
         - [Random](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-random)
-        - [Main Page]
+        - [Main Page](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#main-page)
            - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
            - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
-           - [Month Movies]
-           - [Genre Movies]
+           - [Month Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#month-movies)
+           - [Genre Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#genre-movies)
 
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
