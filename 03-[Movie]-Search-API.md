@@ -140,18 +140,28 @@
 >- url : /api/v1.0/movie/search/?q=[검색어]<br><br>
 >- return data form : <br>
 ```python
-[
-  {
-    "id":             [영화 ID],
-    "title":          [영화 제목],
-    "genre":          [장르],
-    "img":            [영화 포스터 이미지],
-    "first_run_date": [영화 개봉일],
-    "score":          [영화 평점],
-    "nation_code":    [국가]
-  },
-  ...
-]
+{
+  "count":    [개수],
+  "next":     [다음 페이지 url],
+  "previous": [이전 페이지 url],
+  "results": [
+    {
+      "id":    [영화 ID],
+      "title": [영화 제목],
+      "genre": [
+        { "name": [장르] },
+        ...
+      ],
+      "img":            [영화 포스터 이미지]
+      "first_run_date": [영화 개봉일],
+      "score":          [영화 평균 점수],
+      "nation_code": [
+        { "name": "한국" },
+        ...
+      ]
+    }
+  ]
+}
 ```
 
 
