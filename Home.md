@@ -7,7 +7,7 @@
     - __요청주소__ http://{domain}/api/v{x.x}/
 
 ### 2. API
-- [ERD](https://github.com/Fingo-team/fingo-backend/wiki/00-%5BUser%5D-ERD) 
+- [ERD](https://github.com/Fingo-team/fingo-backend/wiki/00-%5BERD%5D-Fingo-Service-ERD) 
 <br><br>
 - UserAPI
     - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API)
