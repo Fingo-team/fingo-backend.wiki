@@ -17,7 +17,6 @@
         - [Logout](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#logout)
         - [Facebook_Login](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#facebook_login)
         - [Upload_Profile](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#upload_profile)
-        - [Activate]
 <br><br>
 - ActivityAPI
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/02-%5BAcitivity%5D-Activity-API)
