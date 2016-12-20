@@ -49,5 +49,5 @@
             - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/06-%5BMovie%5D-Detail-View-API#movie-comments)
 <br><br>
 - StatisticsAPI
-    - [Statistics](https://github.com/Fingo-team/fingo-backend/wiki/05-%5BStatisitcs%5D-Statistics-API#statistics-api)
-        - [All](https://github.com/Fingo-team/fingo-backend/wiki/05-%5BStatisitcs%5D-Statistics-API#all)
+    - [Statistics](https://github.com/Fingo-team/fingo-backend/wiki/07-%5BStatisitcs%5D-Statistics-API#statistics-api)
+        - [All](https://github.com/Fingo-team/fingo-backend/wiki/07-%5BStatisitcs%5D-Statistics-API#all)
