@@ -10,14 +10,14 @@
 ```python
 {
   "user": {
-    "id": [user ID],
-    "nickname": [user 닉네임],
-    "level": [user 레벨],
-    "user_img": [user 프로필 이미지 url],
-    "cover_img": [[user 커버 이미지 url]]
+    "id":        [user ID],
+    "nickname":  [user 닉네임],
+    "level":     [user 레벨],
+    "user_img":  [user 프로필 이미지 url],
+    "cover_img": [user 커버 이미지 url]
   },
   "comment": [댓글],
-  "score": [user 점수]
+  "score":   [user 점수]
 }
 ```
   
