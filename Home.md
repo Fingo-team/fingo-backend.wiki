@@ -6,9 +6,11 @@
     - __v{x.x}__은 api의 버전을 나타냅니다.<br>
     - __요청주소__ http://{domain}/api/v{x.x}/
 
-### 2. API
+### 2. ERD
 - [ERD](https://github.com/Fingo-team/fingo-backend/wiki/00-%5BERD%5D-Fingo-Service-ERD) 
-<br><br>
+<br>
+
+### 3. API
 - UserAPI
     - [Authorization](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API)
         - [SignUp](https://github.com/Fingo-team/fingo-backend/wiki/01-%5BUser%5D-Authorization-API#signup)
@@ -36,7 +38,6 @@
            - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
            - [Month Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#month-movies)
            - [Genre Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#genre-movies)
-
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
         - [Score](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-score)
