@@ -29,19 +29,21 @@
 <br><br>
 - MovieAPI
     - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
-        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
-            - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-comments)
         - [Search](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-search)
         - [Random](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-random)
-        - [Main Page](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#main-page)
-           - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
-           - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
-           - [Month Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#month-movies)
-           - [Genre Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#genre-movies)
     - [Activity](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API)
         - [Comment](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#comment)
         - [Score](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-score)
         - [Wish](https://github.com/Fingo-team/fingo-backend/wiki/04-%5BMovie%5D-Activity-API#movie-wish)
+    - [Main View](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API)
+        - [Main Page](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#main-page)
+           - [BoxOffice](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-list)
+               - [BoxOffice Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-boxoffice-detail-list)
+           - [Month Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#month-movies)
+           - [Genre Movies](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#genre-movies)
+    - [Detail View]
+        - [Detail](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-detail)
+            - [Comments](https://github.com/Fingo-team/fingo-backend/wiki/03-%5BMovie%5D-Search-API#movie-comments)
 <br><br>
 - StatisticsAPI
     - [Statistics](https://github.com/Fingo-team/fingo-backend/wiki/05-%5BStatisitcs%5D-Statistics-API#statistics-api)
