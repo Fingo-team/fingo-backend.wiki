@@ -269,8 +269,9 @@
 >- 장르별 영화10개가 반환됩니다.<br><br>
 >- 요청 : **GET**<br>
 >- url : /api/v1.0/movie/genre/<br><br>
->>- parameter
+>- parameter
 >>- genre
+>
 >- return data form : <br>
 ```python
 {
